@@ -1,0 +1,2 @@
+# youtube_transcript_semanticsearch
+Youtube transcript contexualization and semantic search
